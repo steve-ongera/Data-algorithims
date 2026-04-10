@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\BACKUP\\Complete Projects\\Arrays\\basic_array\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{53BD2649-29A9-4BB0-A897-184ECAFB881A}|basic_array\\basic_array.csproj|d:\\backup\\complete projects\\arrays\\basic_array\\basic_array\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{53BD2649-29A9-4BB0-A897-184ECAFB881A}|basic_array\\basic_array.csproj|solutionrelative:basic_array\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\BACKUP\\Complete Projects\\Arrays\\basic_array\\basic_array\\Program.cs",
+              "RelativeDocumentMoniker": "basic_array\\Program.cs",
+              "ToolTip": "D:\\BACKUP\\Complete Projects\\Arrays\\basic_array\\basic_array\\Program.cs",
+              "RelativeToolTip": "basic_array\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-10T07:51:39.342Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

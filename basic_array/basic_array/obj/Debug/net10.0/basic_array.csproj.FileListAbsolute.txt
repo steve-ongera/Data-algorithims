@@ -1,0 +1,14 @@
+D:\BACKUP\Complete Projects\Arrays\basic_array\basic_array\bin\Debug\net10.0\basic_array.exe
+D:\BACKUP\Complete Projects\Arrays\basic_array\basic_array\bin\Debug\net10.0\basic_array.deps.json
+D:\BACKUP\Complete Projects\Arrays\basic_array\basic_array\bin\Debug\net10.0\basic_array.runtimeconfig.json
+D:\BACKUP\Complete Projects\Arrays\basic_array\basic_array\bin\Debug\net10.0\basic_array.dll
+D:\BACKUP\Complete Projects\Arrays\basic_array\basic_array\bin\Debug\net10.0\basic_array.pdb
+D:\BACKUP\Complete Projects\Arrays\basic_array\basic_array\obj\Debug\net10.0\basic_array.GeneratedMSBuildEditorConfig.editorconfig
+D:\BACKUP\Complete Projects\Arrays\basic_array\basic_array\obj\Debug\net10.0\basic_array.AssemblyInfoInputs.cache
+D:\BACKUP\Complete Projects\Arrays\basic_array\basic_array\obj\Debug\net10.0\basic_array.AssemblyInfo.cs
+D:\BACKUP\Complete Projects\Arrays\basic_array\basic_array\obj\Debug\net10.0\basic_array.csproj.CoreCompileInputs.cache
+D:\BACKUP\Complete Projects\Arrays\basic_array\basic_array\obj\Debug\net10.0\basic_array.dll
+D:\BACKUP\Complete Projects\Arrays\basic_array\basic_array\obj\Debug\net10.0\refint\basic_array.dll
+D:\BACKUP\Complete Projects\Arrays\basic_array\basic_array\obj\Debug\net10.0\basic_array.pdb
+D:\BACKUP\Complete Projects\Arrays\basic_array\basic_array\obj\Debug\net10.0\basic_array.genruntimeconfig.cache
+D:\BACKUP\Complete Projects\Arrays\basic_array\basic_array\obj\Debug\net10.0\ref\basic_array.dll
